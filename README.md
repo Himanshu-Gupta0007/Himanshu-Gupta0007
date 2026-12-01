@@ -38,7 +38,7 @@
   </tr>
   <tr>
     <td><b>💼 Experience</b></td>
-    <td>1 yea — Full Stack Developer DB CONSULTANCY</td>
+    <td>1 year — Full Stack Developer DB CONSULTANCY</td>
   </tr>
   <tr>
     <td><b>🎓 Education</b></td>
