@@ -4,7 +4,7 @@
   <p align="center">
     <b>Full Stack Developer</b> •
     <b>MERN Stack</b> •
-    <b>React.js</b> •bhvhjkhfyufuygh
+    <b>React.js</b> •bhvhjkhfyuf
     <b>Next.js</b> •
     <b>Node.js</b> •
     <b>TypeScript</b> •
